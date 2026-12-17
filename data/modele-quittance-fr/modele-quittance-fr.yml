@@ -1,0 +1,10 @@
+name: "modele-quittance.fr"
+description: "Rent receipt (quittance de loyer) generator for landlords in France. The landlord enters the tenant, the property, the rent and the charges, previews the receipt and downloads a signed PDF that includes the mentions French rental law requires. The free plan needs no account; the paid Pro plan sends the receipt to the tenant every month and handles several properties."
+source_url: "https://modele-quittance.fr/"
+category: "Tenant & Landlord Apps"
+tags:
+  - "freemium"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/modele-quittance.fr.ico"
+markdown: "## Pricing\n\nFreemium. A PDF rent receipt is free, with no account. Pro is 29 € a year (VAT included) and sends the receipt to the tenant automatically each month, keeps the landlord's signature, gives the tenant a link to past receipts and covers several properties and tenants.\n\n## Links\n\n- Website: <https://modele-quittance.fr/>\n- Pricing: <https://modele-quittance.fr/tarifs>\n"
+updated_at: "2026-12-17 01:40"
